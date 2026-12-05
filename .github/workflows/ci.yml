@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20.18.1
+      - run: npm ci
+      - name: Unit, edge-case, invariant, API and parity tests
+        run: npm test
+      - name: Sample run and benchmark
+        run: npm run demo
+
+  frontend:
+    name: Frontend build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - name: Engine copy matches backend
+        run: |
+          npm run sync-engine
+          git diff --exit-code -- src/engine src/data
+      - name: Production build
+        run: npm run build
+
+  docker:
+    name: Docker evaluation run
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run the one-command evaluation
+        run: |
+          docker build -t yubi-bond .
+          docker run --rm yubi-bond
