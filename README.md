@@ -5,7 +5,7 @@
 
 **A deterministic bond pricing engine with day-count aware cash flows, an exact yield solver, analytic risk measures, and a live React desk.**
 
-[![Frontend](https://img.shields.io/badge/Frontend-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-FRONTEND.vercel.app)
+[![Frontend](https://img.shields.io/badge/Frontend-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bond-pricer-a12.vercel.app/)
 [![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://YOUR-API.onrender.com/api/health)
 [![Node 20](https://img.shields.io/badge/Node-20.18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![React 18](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
@@ -19,7 +19,7 @@
 ---
 
 > [!TIP]
-> **Try it live:** the desk is deployed at **[https://YOUR-FRONTEND.vercel.app](https://YOUR-FRONTEND.vercel.app)**. Pick a sample bond, change any term, and watch price, yield, duration and the cash-flow table recompute as you type. If the API is asleep, the page keeps working with a built-in copy of the engine.
+> **Try it live:** the desk is deployed at **[https://bond-pricer-a12.vercel.app/](https://bond-pricer-a12.vercel.app/)**. Pick a sample bond, change any term, and watch price, yield, duration and the cash-flow table recompute as you type. If the API is asleep, the page keeps working with a built-in copy of the engine.
 
 > Built for the **Yubi Engineering Campus Challenge, Problem 1: High-Precision Bond Pricing Engine**.
 
