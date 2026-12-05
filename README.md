@@ -6,13 +6,13 @@
 **A deterministic bond pricing engine with day-count aware cash flows, an exact yield solver, analytic risk measures, and a live React desk.**
 
 [![Frontend](https://img.shields.io/badge/Frontend-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bond-pricer-a12.vercel.app/)
-[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://YOUR-API.onrender.com/api/health)
+[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://yielddesk-bond-pricing-engine.onrender.com/)
 [![Node 20](https://img.shields.io/badge/Node-20.18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![React 18](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
 
-[Live Demo](https://YOUR-FRONTEND.vercel.app) · [Architecture](#architecture) · [Evaluation Results](#evaluation-results) · [Quick Start](#quick-start) · [API Contract](#api-contract)
+[Live Demo](https://bond-pricer-a12.vercel.app/) · [Architecture](#architecture) · [Evaluation Results](#evaluation-results) · [Quick Start](#quick-start) · [API Contract](#api-contract)
 
 </div>
 
